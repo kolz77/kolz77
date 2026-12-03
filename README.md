@@ -21,4 +21,8 @@ DartelX
 
 الروابط الرسمية
 
-* GitHub
+- [GitHub](https://github.com/kolz77)
+- [YouTube](https://www.youtube.com/@kolz.77)
+- [TikTok](https://www.tiktok.com/@kolz.77)
+
+---
